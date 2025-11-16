@@ -10,7 +10,7 @@ from pydantic import BaseModel
 import google.generativeai as genai
 
 
-gemini_api_key = "AIzaSyBgdTFCA_nZ3ECw1psdAq9jB8W6Medhr4c"
+gemini_api_key = "api_key"
 
 if not gemini_api_key:
     raise ValueError("GEMINI_API_KEY is missing. Set it in as an environment variable ")
